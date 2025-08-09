@@ -1,0 +1,24 @@
+h1{
+        color: darkorange ;
+      background-color:  white;
+      font-size: 20px;
+}
+input{
+        font-size: 5px;
+}
+ a{
+         width: 150px;
+         border: 10px;
+ }
+ footer{
+ font-size: 3px;
+background-color: gainsboro;
+ 
+justify-content: space-between;
+ 
+ }
+ p{
+         font-size: 10px;
+         display: flex;
+ }
+  
